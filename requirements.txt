@@ -1,0 +1,6 @@
+# Terminal Notes - Requirements
+#
+# This project uses only Python standard library modules.
+# No external dependencies are required.
+#
+# Tested with Python 3.7+
